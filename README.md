@@ -2,12 +2,15 @@
 
 **AI-Powered Code Review, Optimization & Conversion Engine** built with **FastAPI**, **Groq AI**, **SQLite**, **ChromaDB**, and **React + Tailwind CSS**.
 
-Live Demo:https://coderefine-frontend.onrender.com/
+-Live Demo:https://coderefine-frontend.onrender.com/
 ---
+
 ## Project Overview
 
-CodeRefine is an AI-powered web application that helps developers analyze source code, detect bugs and errors, improve code quality, and generate optimized code with clear explanations.
-It combines a React frontend with a FastAPI backend and uses the Groq API for generative AI. A Retrieval-Augmented Generation (RAG) pipeline, built on ChromaDB and Hugging Face sentence embeddings, supplies relevant context to the model so that reviews are more grounded and useful.
+**CodeRefine** is an AI-powered web application that helps developers analyze source code, detect bugs and errors, improve code quality, and generate optimized code with clear explanations.
+
+It combines a **React** frontend with a **FastAPI** backend and uses the **Groq API** for generative AI. A **Retrieval-Augmented Generation (RAG)** pipeline, built on **ChromaDB** and Hugging Face sentence embeddings, supplies relevant context to the model so that reviews are more grounded and useful.
+
 ----
 ## Problem Statement & Proposed Solution
 **Problem Statement**
@@ -19,12 +22,12 @@ Developers who switch languages need to rewrite logic manually.
 
 CodeRefine provides a single platform where a developer can submit code and receive:
 
-Detected bugs and errors
-Quality and complexity feedback
-An optimized version of the code
-Plain-language explanations of every change
-A side-by-side before-and-after comparison
-Code conversion to another programming language
+- Detected bugs and errors
+- Quality and complexity feedback
+- An optimized version of the code
+- Plain-language explanations of every change
+- A side-by-side before-and-after comparison
+- Code conversion to another programming language
 ---
 ## Features
 
