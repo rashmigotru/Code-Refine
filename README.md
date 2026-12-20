@@ -1,8 +1,6 @@
 # CodeRefine
 
 **AI-Powered Code Review, Optimization & Conversion Engine** built with **FastAPI**, **Groq AI**, **SQLite**, **ChromaDB**, and **React + Tailwind CSS**.
-
--**Live Demo**:https://coderefine-frontend.onrender.com/
 ---
 
 ## Project Overview
