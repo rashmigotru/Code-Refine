@@ -1,12 +1,12 @@
 # CodeRefine
 
 **AI-Powered Code Review, Optimization & Conversion Engine** built with **FastAPI**, **Groq AI**, **SQLite**, **ChromaDB**, and **React + Tailwind CSS**.
+
 Live Demo:https://coderefine-frontend.onrender.com/
 ---
 ## Project Overview
 
 CodeRefine is an AI-powered web application that helps developers analyze source code, detect bugs and errors, improve code quality, and generate optimized code with clear explanations.
-
 It combines a React frontend with a FastAPI backend and uses the Groq API for generative AI. A Retrieval-Augmented Generation (RAG) pipeline, built on ChromaDB and Hugging Face sentence embeddings, supplies relevant context to the model so that reviews are more grounded and useful.
 ----
 ## Problem Statement & Proposed Solution
@@ -36,14 +36,25 @@ Code conversion to another programming language
 - **Settings & Profile**: Manage account details, notifications, and privacy/security controls.
 
 ---
+---
+
 ## Working Process
-**User Authentication**: The user signs up or logs in through the React frontend.
-**Code Submission**: The user submits source code for review, optimization, or conversion.
-**Request Handling**: The frontend sends the request to the FastAPI backend.
-**Retrieval (RAG)**: The backend converts the input into embeddings using all-MiniLM-L6-v2 and retrieves relevant context from ChromaDB.
-**Generation**: The backend builds a prompt from the code and the retrieved context and sends it to the Groq API.
-**Response**: The AI output (bugs, quality review, complexity, optimized code, explanations) is returned to the frontend.
-**Display & Storage**: Results are shown with a before-and-after comparison, and the review is saved to SQLite3 for the user's history.
+
+1. **User Authentication:** The user signs up or logs in through the React frontend.
+
+2. **Code Submission:** The user submits source code for review, optimization, or conversion.
+
+3. **Request Handling:** The frontend sends the request to the FastAPI backend.
+
+4. **Retrieval (RAG):** The backend converts the input into embeddings using all-MiniLM-L6-v2 and retrieves relevant context from ChromaDB.
+
+5. **Generation:** The backend builds a prompt from the code and the retrieved context and sends it to the Groq API.
+
+6. **Response:** The AI output (bugs, quality review, complexity, optimized code, explanations) is returned to the frontend.
+
+7. **Display & Storage:** Results are shown with a before-and-after comparison, and the review is saved to SQLite3 for the user's history.
+
+---
 
 ## Screenshots
 
